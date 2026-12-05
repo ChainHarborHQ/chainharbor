@@ -1,0 +1,14 @@
+{
+  "name": "chainharbor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Free read-only crypto research beta",
+  "scripts": {
+    "test": "node --test sentinel.test.mjs metadata.test.mjs investigation.test.mjs assistant.test.mjs usage.test.mjs",
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
